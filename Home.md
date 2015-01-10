@@ -2,4 +2,6 @@ Mandolin0 is a web form bruteforce tool useful during security assessment activi
 
 Mandolin0 can be used by a command prompt, to see all the available options run:
 
-`Mandolino.exe -h`
+```
+Mandolino.exe -h
+```
