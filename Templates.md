@@ -22,7 +22,7 @@ In every template are defined a number of placeholder that are changed at runtim
 * **{PASSWORD}** is the password taken from the wordlist, that is used to check for weak password
 
 ### Creating a new Template
-If you are auditing a custom web application or simply there any template for a given Web App, you need to create a new template. In order to do so you need:
+If you are auditing a custom web application or simply there is any template for a given Web App, you need to create a new template. In order to do so you need:
 
 * Create a new Directory in the `Data` directory with the name of the template that you want to create (eg. MyTemplate)
 * Create in the newly created directory a file with the same name and with `.txt` extension (eg. MyTemplate.txt)
