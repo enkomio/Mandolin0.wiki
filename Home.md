@@ -12,4 +12,6 @@ In order to create an efficient tool Mandolin0 run every request in parallel and
 
 The number of threads used is not fixed and is calculated based on an heuristic that take into account the current response time of the web server. This will ensure to have always an optimal number of threads without asking to the user to set this number.
 
-Two important concept behind Mandolin0 are `Template` and `Oracle`. To know more about them take a look at the page listed on the right side panel.
+Two important concept behind Mandolin0 are `Template` and `Oracle`. Both of them are located in the `Data` directory and are used to define the request that must be sent to login to the application and how to recognise if the tool discovered a user password.
+
+To know more about them take a look at the page listed on the right side panel.
