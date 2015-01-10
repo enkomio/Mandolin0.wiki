@@ -11,3 +11,5 @@ Most of the available options can be also configured in the configuration file `
 In order to create an efficient tool Mandolin0 run every request in parallel and in an asynchronous way. This mean that you can DOS the audited application, so please pay attention to what you are doing. 
 
 The number of threads used is not fixed and is calculated based on an heuristic that take into account the current response time of the web server. This will ensure to have always an optimal number of threads without asking to the user to set this number.
+
+Two important concept behind Mandolin0 are `Template` and `Oracle`. To know more about them take a look at the page listed on the right side panel.
