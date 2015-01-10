@@ -24,6 +24,6 @@ In every template are defined a number of placeholder that are changed at runtim
 ### Creating a new Template
 If you are auditing a custom web application or simply there is any template for a given Web App, you need to create a new template. In order to do so you need:
 
-* Create a new Directory in the `Data` directory with the name of the template that you want to create (eg. MyTemplate)
+* Create a new Directory in the `Data\Templates` directory with the name of the template that you want to create (eg. MyTemplate)
 * Create in the newly created directory a file with the same name and with `.txt` extension (eg. MyTemplate.txt)
 * Include in this file the template of your request. To do that you need to known what is the exact request that is sent to the server. However isn't necessary to include the `Host` and `Content-Length` headers. Pay attention that if it is a POST request you need to include the `Content-Type` header
