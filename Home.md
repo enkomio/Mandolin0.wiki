@@ -5,3 +5,9 @@ Mandolin0 can be used by a command prompt, to see all the available options run:
 ```
 Mandolino.exe -h
 ```
+
+Most of the available options can be also configured in the configuration file `mandolin0.config`. In this way isn't necessary to specify every time a given option.
+
+In order to create an efficient tool Mandolin0 run every request in parallel and in an asynchronous way. This mean that you can DOS the audited application, so please pay attention to what you are doing. 
+
+The number of threads used is not fixed and is calculated based on an heuristic that take into account the current response time of the web server. This will ensure to have always an optimal number of threads without asking to the user to set this number.
