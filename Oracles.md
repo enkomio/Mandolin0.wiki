@@ -1,5 +1,5 @@
 ### Introduction
-Oracle are XML files used to verify if a given request has successful identified a password or not. You can specify to use a given Oracle thourg the `--oracle` option.
+Oracle are XML files used to verify if a given request has successful identified a password or not. You can specify to use a given Oracle through the `--oracle` option.
 
 This is an example of Oracle:
 
