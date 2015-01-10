@@ -1,5 +1,5 @@
 ### Introduction
-Template are plain text file that describe the HTTP request that must be sent in order to login to the web application.
+Template are plain text file that describe the HTTP request that must be sent in order to login to the web application. You can specify to use a given Template through the `--template` option.
 
 An example of template is the follow:
 
