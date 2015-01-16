@@ -17,7 +17,7 @@ Two important concept behind Mandolin0 are `Template` and `Oracle`. Both of them
 To know more about them take a look at the page listed on the right side panel.
 
 # Running Mandolin0 on linux
-Mandolin0 was created by using only .NET libraries supported by the Mono framework. In this way you can run Mandolin0 also on Linux by just installing mono. After you have installed mono run:
+Mandolin0 was created by using only .NET libraries supported by the [Mono framework](http://www.mono-project.com/). In this way you can run Mandolin0 also on Linux by just installing mono. After you have installed Mono run:
 
 ```
 mono Mandolin0.exe -h
