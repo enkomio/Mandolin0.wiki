@@ -15,3 +15,12 @@ The number of threads used is not fixed and is calculated based on an heuristic 
 Two important concept behind Mandolin0 are `Template` and `Oracle`. Both of them are located in the `Data` directory and are used to define the request that must be sent to login to the application and how to recognise if the tool discovered a user password.
 
 To know more about them take a look at the page listed on the right side panel.
+
+# Running Mandolin0 on linux
+Mandolin0 was created by using only .NET libraries supported by the Mono framework. In this way you can run Mandolin0 also on Linux by just installing mono. After you have installed mono run:
+
+```
+mono Mandolin0.exe -h
+```
+
+to execute Mandolin0 and showing the help menù.
